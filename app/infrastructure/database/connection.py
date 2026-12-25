@@ -10,8 +10,7 @@ from sqlalchemy.pool import NullPool
 
 DATABASE_URL = os.getenv(
     "DATABASE_URL",
-    "postgresql+asyncpg://warehouse_user:warehouse_password@127.0.0.1:5432/warehouse_db",
-)
+    "postgresql+asyncpg://warehouse_user:warehouse_password@127.0.0.1:5432/warehouse_db").strip()
 
 engine = create_async_engine(
     DATABASE_URL,
