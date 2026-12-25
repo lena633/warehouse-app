@@ -1,0 +1,11 @@
+﻿fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+asyncpg
+pydantic
+pandas
+openpyxl
+python-multipart
+pytest
+pytest-asyncio
+httpx
